@@ -25,3 +25,8 @@ node_modules/
 venv/
 android/build/
 android/app/build/
+
+**/node_modules/
+**/.venv/
+**/venv/
+**/build/
