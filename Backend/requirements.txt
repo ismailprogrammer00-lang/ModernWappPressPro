@@ -1,0 +1,2 @@
+# Pure Python 3.11+ standard library only.
+# No external PyPI packages required, ensuring zero dependency conflicts on Windows or Render.com.

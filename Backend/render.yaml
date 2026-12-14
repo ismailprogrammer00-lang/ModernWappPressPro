@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: wapppress-apk-backend
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: WAPPPRESS_DATA_DIR
+        value: /tmp/wapppress_builds
+      - key: ALLOWED_ORIGIN
+        value: "*"
+      - key: ANDROID_HOME
+        value: /opt/android-sdk
+      - key: ANDROID_KEYSTORE_PASS
+        generateValue: true
